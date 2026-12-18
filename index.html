@@ -753,15 +753,16 @@
             color: var(--accent-text);
         }
 
+        /* v18.20: een gekozen keuze is lichtgroen, zodat alleen de hoofdknop vol groen is */ 
         .recipient-chip.active {
-            background: var(--accent-strong);
-            border-color: var(--accent-strong);
-            color: white;
-            box-shadow: 0 2px 12px var(--accent-glow);
+            background: #ecfdf5;
+            border-color: #10b981;
+            color: #047857;
+            box-shadow: none;
         }
 
         .recipient-chip.active:hover {
-            background: var(--accent-hover);
+            background: #d1fae5;
         }
 
         .recipient-custom {
