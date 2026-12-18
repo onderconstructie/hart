@@ -2062,6 +2062,15 @@
         .header-banner .logo-mark svg { width:56px; height:56px; }
         .header-banner .logo-text { font-size:1.625rem; line-height:1.2; margin-top:0.5rem; color:#1e293b; }
         .header-banner .logo-sub { font-size:0.9375rem; line-height:1.5; margin-top:0.125rem; color:#64748b; }
+        /* v18.21: hier is .logo het blok met pictogram, titel en ondertitel, niet het pictogram zelf. De gedeelde kop maakte dat blok op een gsm
+           44 px klein, zodat de titel achter de tabs verdween. Het blok houdt zijn eigen maat; alleen het pictogram wordt 44 px. */
+        @media (max-width:599px) {
+            /* Deze tool heeft vier knoppen rechtsboven: een pictogram in het midden botst met het sterretje. Daarom staat het hier naast de titel, onder de knoppen. */
+            header[data-oc-kop][data-stand="groot"] #logo-home { width:auto !important; height:auto !important; margin:2.5rem auto 0 !important; display:flex; flex-direction:row !important; align-items:center; justify-content:center; gap:0.5rem; }
+            header[data-oc-kop][data-stand="groot"] #logo-home .logo-mark, header[data-oc-kop][data-stand="groot"] #logo-home .logo-mark svg { width:32px !important; height:32px !important; margin:0 !important; flex:none; }
+            header[data-oc-kop][data-stand="groot"] #logo-home .logo-text { margin:0 !important; }
+            header[data-oc-kop][data-stand="groot"] #logo-home .logo-sub { position:absolute !important; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; margin:0 !important; }
+        }
         .header-banner .oc-back { top:1.25rem; left:1.25rem; padding:0; gap:0.5rem; justify-content:flex-start; }
         .header-banner .banner-info-btn { top:1.25rem; right:1.25rem; }
         @media (min-width:560px) {
